@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/background"
+        tools:context=".login">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardView2"
+            android:layout_width="342dp"
+            android:layout_height="422dp"
+            app:cardBackgroundColor="#F39E4F7A"
+            app:cardCornerRadius="20dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/cardView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:cardBackgroundColor="#B36A9A"
+                tools:layout_editor_absoluteX="1dp"
+                tools:layout_editor_absoluteY="43dp">
+
+                <ImageView
+                    android:id="@+id/imageView3"
+                    android:layout_width="145dp"
+                    android:layout_height="131dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.502"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.144"
+                    app:srcCompat="@drawable/logo" />
+
+                <TextView
+                    android:id="@+id/textView"
+                    android:layout_width="320dp"
+                    android:layout_height="41dp"
+                    android:fontFamily="@font/acme"
+                    android:text="Sejam bem-vindos de volta"
+                    android:textColor="@color/white"
+                    android:textSize="30sp"
+                    android:textStyle="normal|bold|italic"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.041" />
+
+                <EditText
+                    android:id="@+id/inputSenha"
+                    android:layout_width="261dp"
+                    android:layout_height="45dp"
+                    android:background="@drawable/fundo_edittext_redondo"
+                    android:backgroundTint="@color/white"
+                    android:drawableStart="@drawable/baseline_lock_24"
+                    android:ems="10"
+                    android:fontFamily="@font/handlee"
+                    android:hint="Digite sua senha"
+                    android:inputType="textPassword"
+                    android:textColorHint="@color/black"
+                    android:textSize="20sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.506"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.655"
+                    tools:ignore="TouchTargetSizeCheck" />
+
+                <EditText
+                    android:id="@+id/inputEmail"
+                    android:layout_width="261dp"
+                    android:layout_height="45dp"
+                    android:background="@drawable/fundo_edittext_redondo"
+                    android:backgroundTint="@color/white"
+                    android:drawableStart="@drawable/baseline_alternate_email_24"
+                    android:ems="10"
+                    android:fontFamily="@font/handlee"
+                    android:hint="Digite seu email"
+                    android:inputType="textEmailAddress"
+                    android:textColorHint="@color/black"
+                    android:textSize="20sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.506"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.501"
+                    tools:ignore="MissingConstraints,TouchTargetSizeCheck" />
+
+                <Button
+                    android:id="@+id/btnEntrar"
+                    android:layout_width="233dp"
+                    android:layout_height="51dp"
+                    android:backgroundTint="#68254C"
+                    android:fontFamily="@font/handlee"
+                    android:text="Logar"
+                    android:textSize="20dp"
+                    android:textStyle="normal|bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.504"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.838"
+                    tools:ignore="MissingConstraints" />
+
+                <Button
+                    android:id="@+id/btnIrParaCadastro"
+                    android:layout_width="190dp"
+                    android:layout_height="48dp"
+                    android:backgroundTint="#37182A"
+                    android:fontFamily="@font/handlee"
+                    android:text="Sou novo aqui"
+                    android:textSize="18sp"
+                    android:textStyle="normal|bold"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.967"
+                    tools:ignore="MissingConstraints" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

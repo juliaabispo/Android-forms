@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".login" >
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView2"
+        android:layout_width="350dp"
+        android:layout_height="593dp"
+        app:cardBackgroundColor="#F39E4F7A"
+        app:cardCornerRadius="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:cardBackgroundColor="#B36A9A"
+            tools:layout_editor_absoluteX="1dp"
+            tools:layout_editor_absoluteY="43dp">
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="343dp"
+                android:layout_height="67dp"
+                android:fontFamily="@font/handlee"
+                android:text="Preciso que nos informe alguns dados para concluir o cadastro:"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="normal|bold|italic"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.333"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.331" />
+
+            <ImageView
+                android:id="@+id/imageView3"
+                android:layout_width="145dp"
+                android:layout_height="131dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.502"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.09"
+                app:srcCompat="@drawable/logo" />
+
+            <Button
+                android:id="@+id/btnVoltar"
+                android:layout_width="190dp"
+                android:layout_height="43dp"
+                android:backgroundTint="#37182A"
+                android:fontFamily="@font/handlee"
+                android:text="Voltar para Login"
+                android:textSize="18sp"
+                android:textStyle="normal|bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.987"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="345dp"
+                android:layout_height="39dp"
+                android:fontFamily="@font/acme"
+                android:text="Seja bem-vindos ao cadastro"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="normal|bold|italic"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.028" />
+
+            <EditText
+                android:id="@+id/inputSenha"
+                android:layout_width="261dp"
+                android:layout_height="45dp"
+                android:background="@drawable/fundo_edittext_redondo"
+                android:backgroundTint="#FFFFFF"
+                android:drawableStart="@drawable/baseline_lock_24"
+                android:ems="10"
+                android:fontFamily="@font/handlee"
+                android:hint="Digite sua senha"
+                android:inputType="textPassword"
+                android:textColorHint="#090808"
+                android:textSize="20sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.584"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.645"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <EditText
+                android:id="@+id/inputEmail"
+                android:layout_width="261dp"
+                android:layout_height="45dp"
+                android:background="@drawable/fundo_edittext_redondo"
+                android:backgroundTint="@color/white"
+                android:drawableStart="@drawable/baseline_alternate_email_24"
+                android:ems="10"
+                android:fontFamily="@font/handlee"
+                android:hint="Digite seu email"
+                android:inputType="textEmailAddress"
+                android:textColorHint="@color/black"
+                android:textSize="20sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.584"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.536"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <EditText
+                android:id="@+id/inputNome"
+                android:layout_width="261dp"
+                android:layout_height="45dp"
+                android:background="@drawable/fundo_edittext_redondo"
+                android:backgroundTint="@color/white"
+                android:drawableStart="@drawable/outline_account_circle_24"
+                android:ems="10"
+                android:fontFamily="@font/handlee"
+                android:hint="Digite seu nome"
+                android:inputType="text"
+                android:textColorHint="@color/black"
+                android:textSize="20sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.595"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.421"
+                tools:ignore="TouchTargetSizeCheck" />
+            <ImageView
+                android:id="@+id/imgFoto"
+                android:layout_width="72dp"
+                android:layout_height="85dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.801"
+                app:srcCompat="@drawable/baseline_add_to_photos_24" />
+
+            <Button
+                android:id="@+id/btnCadastrar"
+                android:layout_width="233dp"
+                android:layout_height="51dp"
+                android:backgroundTint="#68254C"
+                android:fontFamily="@font/handlee"
+                android:text="Cadastrar"
+                android:textSize="20sp"
+                android:textStyle="normal|bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.504"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.909" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
